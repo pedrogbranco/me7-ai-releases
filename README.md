@@ -2,7 +2,7 @@
 
 Installers for **ME7 AI**: a map editor, live logger, flash reader and diagnostic tool for Bosch ME7.5 engine computers, in one Windows app, with an AI that answers about the map in front of you.
 
-**Product page:** https://me7-ai.web.app
+**Product page:** https://me7ai.pedrobranco.pt
 
 Get the installer from [Releases](../../releases).
 
