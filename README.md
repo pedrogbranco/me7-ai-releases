@@ -1,5 +1,7 @@
 # ME7 AI downloads
 
+> **ME7 AI is now Motorlogik ME7.** It continues as part of Motorlogik, free map editors for Bosch engine computers: https://motorlogik.pedrobranco.pt. Downloads: https://github.com/pedrogbranco/motorlogik/releases. This repo is archived; the old ME7 AI installers stay here.
+
 Installers for **ME7 AI**: a map editor, live logger, flash reader and diagnostic tool for Bosch ME7.5 engine computers, in one Windows app, with an AI that answers about the map in front of you.
 
 **Product page:** https://me7ai.pedrobranco.pt
